@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Logs
+*.txt
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code settings
+.claude/
